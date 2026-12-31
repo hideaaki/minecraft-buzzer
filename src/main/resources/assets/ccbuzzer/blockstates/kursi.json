@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "ccbuzzer:block/kursi"}, "facing=east": {"model": "ccbuzzer:block/kursi", "y": 90}, "facing=south": {"model": "ccbuzzer:block/kursi", "y": 180}, "facing=west": {"model": "ccbuzzer:block/kursi", "y": 270}}}

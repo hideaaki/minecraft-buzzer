@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "ccbuzzer:block/meja"}, "facing=east": {"model": "ccbuzzer:block/meja", "y": 90}, "facing=south": {"model": "ccbuzzer:block/meja", "y": 180}, "facing=west": {"model": "ccbuzzer:block/meja", "y": 270}}}

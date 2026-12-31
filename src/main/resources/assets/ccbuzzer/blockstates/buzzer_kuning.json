@@ -1,0 +1,1 @@
+{"variants": {"lit=false": {"model": "ccbuzzer:block/buzzer_kuning"}, "lit=true": {"model": "ccbuzzer:block/buzzer_kuning_on"}}}

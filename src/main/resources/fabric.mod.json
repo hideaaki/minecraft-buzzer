@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"ccbuzzer","version":"1.0.0","name":"Buzzer Cerdas Cermat",
+"description":"Buzzer, meja dan kursi sekolah 3D untuk cerdas cermat.","environment":"*",
+"entrypoints":{"main":["id.cc.buzzer.BuzzerMod"]},
+"depends":{"fabricloader":">=0.19.5","minecraft":"~26.3","java":">=25","fabric-api":"*"}}
